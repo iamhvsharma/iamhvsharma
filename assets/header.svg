@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 340" role="img" aria-labelledby="t d">
+  <title id="t">Harshvardhan Sharma, AI full-stack engineer</title>
+  <desc id="d">Animated diagram: messages flow into an AI agent, which passes work to a CRM, an app and automations.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#15100b"/><stop offset="1" stop-color="#2a1c0f"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#f5a742" stop-opacity=".4"/><stop offset="1" stop-color="#f5a742" stop-opacity="0"/></radialGradient>
+    <path id="p1" d="M745 170 H890"/>
+    <path id="p2" d="M890 170 C970 170 970 75 1050 75"/>
+    <path id="p3" d="M890 170 H1050"/>
+    <path id="p4" d="M890 170 C970 170 970 265 1050 265"/>
+  </defs>
+  <style>
+    text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+    .in{animation:in .8s ease-out both}.b{animation-delay:.2s}.c{animation-delay:.4s}
+    @keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+    .wire{fill:none;stroke:#6b4a26;stroke-width:2}
+    .flow{fill:none;stroke:#f5a742;stroke-width:3;stroke-linecap:round;stroke-dasharray:14 400;stroke-dashoffset:14;animation:flow 3.6s linear infinite}
+    .out{animation-delay:1.2s}
+    @keyframes flow{0%{stroke-dashoffset:14}40%,100%{stroke-dashoffset:-240}}
+    .glow{transform-origin:890px 170px;animation:pulse 3.6s ease-in-out infinite}
+    @keyframes pulse{0%,100%{opacity:.5;transform:scale(.9)}40%{opacity:1;transform:scale(1.12)}}
+    .n rect{fill:#1d150d;stroke:#8a6031;stroke-width:1.5}.n text{fill:#f3e6d3;font-size:18px;font-weight:600;text-anchor:middle}
+    @media (prefers-reduced-motion:reduce){.in,.flow,.glow{animation:none}}
+  </style>
+  <rect width="1200" height="340" rx="18" fill="url(#bg)"/>
+  <g class="in"><text x="56" y="138" font-size="50" font-weight="800" fill="#fbf3e6" letter-spacing="-1.5">Harshvardhan Sharma</text></g>
+  <g class="in b"><text x="58" y="188" font-size="28" font-weight="600" fill="#f5a742">AI full-stack engineer</text></g>
+  <g class="in c"><text x="58" y="234" font-size="19" fill="#cdb89c">Multi-agent systems, WhatsApp bots, web and mobile apps</text></g>
+  <circle class="glow" cx="890" cy="170" r="95" fill="url(#glow)"/>
+  <g class="wire"><use xlink:href="#p1"/><use xlink:href="#p2"/><use xlink:href="#p3"/><use xlink:href="#p4"/></g>
+  <use class="flow" xlink:href="#p1"/><use class="flow out" xlink:href="#p2"/><use class="flow out" xlink:href="#p3"/><use class="flow out" xlink:href="#p4"/>
+  <g class="n"><rect x="665" y="146" width="110" height="48" rx="12"/><text x="720" y="176">Message</text>
+  <rect x="1020" y="51" width="130" height="48" rx="12"/><text x="1085" y="81">CRM</text>
+  <rect x="1020" y="146" width="130" height="48" rx="12"/><text x="1085" y="176">App</text>
+  <rect x="1020" y="241" width="130" height="48" rx="12"/><text x="1085" y="271">Automation</text></g>
+  <circle cx="890" cy="170" r="42" fill="#f5a742"/><text x="890" y="177" font-size="20" font-weight="800" text-anchor="middle" fill="#1d150d">Agent</text>
+</svg>
